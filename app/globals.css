@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* B/N minimal */
+:root {
+  --bg: #ffffff;
+  --fg: #0a0a0a;
+  --muted: #6b7280;
+  --line: #e5e7eb;
+}
+
+html, body {
+  background: var(--bg);
+  color: var(--fg);
+  font-feature-settings: "ss01" on, "cv10" on;
+}
+
+.container { @apply max-w-6xl mx-auto px-4 sm:px-6; }
+.card { @apply border border-[var(--line)] rounded-2xl p-6 shadow-sm; }
+.btn { @apply inline-flex items-center justify-center rounded-xl border border-black px-4 py-2 text-sm font-medium transition hover:-translate-y-0.5 hover:shadow; }
+.btn-primary { @apply bg-black text-white hover:bg-black/90; }
+.prose :where(code):not(:where([class~="not-prose"] *)) { @apply text-xs; }
